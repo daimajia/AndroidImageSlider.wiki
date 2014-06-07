@@ -1,5 +1,3 @@
-##Getting Start
-
 Let's getting start to use AndroidImageSlider.
 The first thing you have to do, is to load this library to your environment.
 
