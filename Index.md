@@ -6,5 +6,5 @@ Welcome to contribute wiki. :-D
 
 When you decide to use this library:
 
-* [Getting Start](./Getting Start.md)
+* [Getting Start](Getting Start.md)
 
