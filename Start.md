@@ -1,0 +1,60 @@
+##Start using
+
+After your finished the configuration, you can start to using this.
+
+####Step1
+
+Add layout to your Layout.
+
+```java
+<com.daimajia.slider.library.SliderLayout
+        android:id="@+id/slider"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+/>
+```
+
+####Step2
+
+Get the SliderLayout instance by involk `findViewById`. For example:
+
+```java
+
+SliderLayout sliderShow = (SliderLayout)findViewById(R.id.slider);
+
+```
+
+####Step3
+
+Let's make a slider, and add it into the sliderShow.
+
+```java
+
+TextSliderView textSliderView = new TextSliderView(this);
+testSliderView
+	.description("Game of Thrones")
+	.image("http://images.boomsbeat.com/data/images/full/19640/game-of-thrones-season-4-jpg.jpg");
+	
+sliderShow.addSlider(textSliderView);
+
+```
+
+There are two preset slider show you can choose. 
+
+- DefaultSliderView : a default slider view, which only show an image.
+- TextSliderView : a slider view which can not only show image but also have an ability to show some description text.
+
+Of course, you can custom your own slider view.
+
+------
+
+There also are some functions to change the properties of the SliderLayout.
+
+for example:
+
+- setPresetTransformer
+- setPresetIndicator
+
+
+
+
