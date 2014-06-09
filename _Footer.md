@@ -1,1 +1,1 @@
-This wiki is still under construction, I'll finish this wiki in 2013/6/15. :-D
+This wiki is still under construction, I'll finish this wiki before 2014/6/15. :-D
