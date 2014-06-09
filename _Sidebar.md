@@ -1,0 +1,9 @@
+Basic
+ - [Configure](Getting-Start)
+ - [Start using](Start-Using)
+
+Advanced Custom
+ - [Indicator](Custom-Indicators)
+ - Slider view
+ - Transform effect
+ - Slider child view animation
