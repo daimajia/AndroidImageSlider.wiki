@@ -49,6 +49,8 @@ Custom your own properties.
         />
 ```
 
+***
+
 ![Demo-2](http://ww2.sinaimg.cn/mw690/610dc034jw1eh7ml8me63j203h00z3y9.jpg)
 	
 ```xml
@@ -71,6 +73,8 @@ Custom your own properties.
         />
 ```
 
+***
+
 ![Demo-3](http://ww4.sinaimg.cn/mw690/610dc034jw1eh7mp7q3fxj202900y3y9.jpg)
 ```xml
     <com.daimajia.slider.library.Indicators.PagerIndicator
@@ -91,3 +95,38 @@ Custom your own properties.
         custom:unselected_height="6dp"
         />
 ```
+
+***
+
+![Demo-4](http://ww4.sinaimg.cn/mw690/610dc034jw1eh7n82vqk3j203401e0sh.jpg)
+```xml
+    <com.daimajia.slider.library.Indicators.PagerIndicator
+        android:id="@+id/custom_indicator"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        custom:selected_color="#0095BF" 
+        custom:unselected_color="#55333333"
+        custom:selected_drawable="@drawable/bird"
+        custom:shape="oval"
+        custom:selected_padding_left="6dp"
+        custom:selected_padding_right="6dp"
+        custom:unselected_padding_left="2dp"
+        custom:unselected_padding_right="2dp"
+        custom:selected_width="6dp"
+        custom:selected_height="6dp"
+        custom:unselected_width="6dp"
+        custom:unselected_height="6dp"
+        />
+```
+Please notice: `custom:selected_color` will not work, because you set an image as indicator. So, the build-in properties shape/color/width/height will not work.
+
+###Step3
+
+Bind it with a `SliderLayout` instance.
+
+```java
+slider.setCustomIndicator((PagerIndicator) findViewById(R.id.custom_indicator));
+```
+
+If you have a better indicator idea, please feel relax to [email me](mailto:daimajia@gmail.com), or submit a issue. :-D
