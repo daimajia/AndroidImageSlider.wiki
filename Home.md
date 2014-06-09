@@ -1,11 +1,9 @@
-##Welcome to the AndroidImageSlider wiki!
+##Android Image Slider
+
+![](http://www.easyicon.net/api/resize_png_new.php?id=1146049&size=128)
 
 AndroidImageSlider is an Android slider library, which contains amazing and high compatible features.
 
-Welcome to contribute wiki. :-D
+I'm trying to make this be the sexiest slider library in the Android. 
 
-When you decide to use this library:
-
-* [Getting Start](wiki/Getting-Start)
-* [Start Using](wiki/Start-Using)
-
+[mkdnlink]:https://github.com/daimajia/AndroidImageSlider/wiki/_Sidebar/
