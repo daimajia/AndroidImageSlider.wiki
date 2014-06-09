@@ -119,7 +119,7 @@ Custom your own properties.
         custom:unselected_height="6dp"
         />
 ```
-Please notice: `custom:selected_color` will not work, because you set an image as indicator. So, the build-in properties shape/color/width/height will not work.
+Please notice: `custom:selected_color`,`custom:selected_width`,`custom:selected_height` will not work, because you set an image as indicator. So, the build-in properties shape/color/width/height will not work.
 
 ###Step3
 
