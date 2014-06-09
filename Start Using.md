@@ -56,8 +56,10 @@ for example:
 |setIndicatorVisibility	| Set the visibility of indicators.|
 |setSliderTransformDuration | Set the slider show duration|
 |startAutoCycle			|Start auto cycle	|
-|stopAutoCycle			|Stop auto cycle	|					
+|stopAutoCycle			|Stop auto cycle	|	
 
+If you want to custom your own indicators. Please visit [Custom Indicator](Wiki/(I\)-Custom-Indicatos)
 
+If you want to custom your own slider transform effect. Please visit [Custom Transform](Wiki/(II\)-Custom-Transform)
 
 
