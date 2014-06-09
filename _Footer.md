@@ -1,1 +1,1 @@
-This wiki is still under construction, I'll finish this wiki before 2014/6/15. :-D
+Welcome to contribute and share your amazing [transformer](https://github.com/daimajia/AndroidImageSlider/wiki/Transform-effect) and [slider child view animation](https://github.com/daimajia/AndroidImageSlider/wiki/Slider-child-view-animation) design. :smile: 
