@@ -6,14 +6,15 @@ I'm trying to make this be the sexiest ![](https://camo.githubusercontent.com/21
 
 Now, let's start this amazing journey.
 
-####Basic Usage
+###Basic
  - [Configure](Getting-Start)
  - [Start using](Start-Using)
 
-####Advanced Custom
+###Advanced Custom
  - [Indicator](Custom-Indicators)
- - Slider view
- - Transform effect
- - Slider child view animation
+ - [Slider view](Slider-view)
+ - [Transform effect](Transform-effect)
+ - [Slider child view animation](Slider-child-view-animation)
+
 
 If you have some good idea in your mind, please feel relax to [email me](mailto:daimajia@gmail.com) or submit a issue.
