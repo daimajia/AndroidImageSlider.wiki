@@ -5,5 +5,5 @@ Basic
 Advanced Custom
  - [Indicator](Custom-Indicators)
  - [Slider view](Slider-view)
- - Transform effect
+ - [Transform effect](Transform-effect)
  - Slider child view animation
