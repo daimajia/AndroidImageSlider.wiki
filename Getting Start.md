@@ -9,9 +9,20 @@ The first thing you have to do, is to load this library to your environment.
 If you are using Android Studio, just add a one line code to your project root `build.gralde`.
 
 ```groovy
-dependencies {
-	   compile 'com.daimajia.slider:library:1.0@aar'
-	   }
+dependencies{
+    compile 'com.daimajia.slider:library:1.0.1@aar'
+}
+```
+
+If you are using maven to manage your project, add below to your `pom.xml`
+
+```xml
+<dependency>
+    <groupId>com.daimajia.slider</groupId>
+    <artifactId>library</artifactId>
+    <version>1.0.1</version>
+    <type>apklib</type>
+</dependency>
 ```
 
 then, please click the `sync now`, on the top of the Android Stuio to make sure that the library will be downloaded to the local storage.
