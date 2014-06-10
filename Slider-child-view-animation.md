@@ -99,7 +99,7 @@ NOTICE：To make it more compatible, please use `ViewHelper` to get the properti
 
 Use it.
 
-```
+```java
 slider.setCustomAnimation(new DescriptionAnimation());
 ```
 
