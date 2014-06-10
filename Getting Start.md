@@ -37,5 +37,4 @@ add `storage` and `internet` permissions to your `AndroidManifest.xml`.
 <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
 ```
 
-That's it for configuration, Let's [start to using](Wiki/Start-Using) this. 
-
+That's it for configuration, Let's [start to using](Start-Using) this. 
