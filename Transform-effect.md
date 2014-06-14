@@ -1,6 +1,10 @@
 The transform effect is the visual effect when a slider changes.
 
-There are 15 preset transform effects you can use by calling `setPresetTransformer(Transformer ts)`.
+There are 15 preset transform effects you can use by calling:
+
+```java
+setPresetTransformer(Transformer ts)
+```
 
 If you want to create your own custom transform effect:
 
