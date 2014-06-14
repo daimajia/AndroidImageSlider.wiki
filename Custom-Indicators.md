@@ -121,6 +121,37 @@ Custom your own properties.
 ```
 Please notice: `custom:selected_color`,`custom:selected_width`,`custom:selected_height` will not work, because you set an image as indicator. So, the build-in properties shape/color/width/height will not work.
 
+There are also some preset styles you can use. Source is [here](https://github.com/daimajia/AndroidImageSlider/blob/master/library%2Fsrc%2Fmain%2Fres%2Fvalues%2Fstyles.xml).
+
+Preset-1:
+
+![](http://ww3.sinaimg.cn/mw690/610dc034jw1ehdhc9drczj202l0160p7.jpg)
+```xml
+    <com.daimajia.slider.library.Indicators.PagerIndicator
+        android:id="@+id/custom_indicator"
+        style="@style/AndroidImageSlider_Magnifier_Oval_Black"
+        />
+```
+***
+Preset-2:
+
+![](http://ww4.sinaimg.cn/mw690/610dc034jw1ehdhc5zj9gj203a019jr5.jpg)
+```xml
+    <com.daimajia.slider.library.Indicators.PagerIndicator
+        android:id="@+id/custom_indicator"
+        style="@style/AndroidImageSlider_Attractive_Rect_Blue"
+        />
+```
+***
+Preset-3:
+
+![](http://ww2.sinaimg.cn/mw690/610dc034jw1ehdhc0hzb1j202g01aa9t.jpg)
+```xml
+    <com.daimajia.slider.library.Indicators.PagerIndicator
+        android:id="@+id/custom_indicator"
+        style="@style/AndroidImageSlider_Corner_Oval_Orange"
+        />
+```
 ###Step3
 
 Bind it with a `SliderLayout` instance.
