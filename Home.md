@@ -16,5 +16,7 @@ Now, let's start this amazing journey.
  - [Transform effect](Transform-effect)
  - [Slider child view animation](Slider-child-view-animation)
 
+Wiki contributors:
+- [Joshua Kovach](https://github.com/shekibobo)
 
 If you have some good idea in your mind, please feel relax to [email me](mailto:daimajia@gmail.com) or submit a issue.
