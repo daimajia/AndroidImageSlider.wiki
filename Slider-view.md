@@ -1,16 +1,12 @@
-Slider view is the view that show in `SliderLayout`. There are two preset slider view.
-- [DefaultSliderView](https://github.com/daimajia/AndroidImageSlider/blob/master/library%2Fsrc%2Fmain%2Fjava%2Fcom%2Fdaimajia%2Fslider%2Flibrary%2FSliderTypes%2FDefaultSliderView.java)
-- [TextSliderView](https://github.com/daimajia/AndroidImageSlider/blob/master/library%2Fsrc%2Fmain%2Fjava%2Fcom%2Fdaimajia%2Fslider%2Flibrary%2FSliderTypes%2FTextSliderView.java)
-
-`DefaultSliderView` just simply show an image.
-
-`TextSliderView` show not only an image but also a description text.
+A `SliderView` is the view that shows in `SliderLayout`. There are two preset slider views.
+- [`DefaultSliderView`](https://github.com/daimajia/AndroidImageSlider/blob/master/library%2Fsrc%2Fmain%2Fjava%2Fcom%2Fdaimajia%2Fslider%2Flibrary%2FSliderTypes%2FDefaultSliderView.java) can only show an image.
+- [`TextSliderView`](https://github.com/daimajia/AndroidImageSlider/blob/master/library%2Fsrc%2Fmain%2Fjava%2Fcom%2Fdaimajia%2Fslider%2Flibrary%2FSliderTypes%2FTextSliderView.java) can show an image and description text.
 
 It's very very easy to make your own custom Slider View.
 
-###Step1
+### Step 1
 
-Define a layout xml, which represent the layout you want to show in `SliderLayout`.
+Define an xml layout which represents the layout you want to show in `SliderLayout`.
 
 For example:
 
@@ -46,7 +42,9 @@ For example:
         </LinearLayout>
 </RelativeLayout>
 ```
-Tip: if you want to have a `ProgressBar`, then add a `ProgressBar` and name it `loading_bar`, you don't need to manipulate it, the library will do it.
+
+**Tip:** If you want to have a `ProgressBar`, then add a `ProgressBar` and name it `loading_bar`, you don't need to manipulate it, the library will do it.
+
 ```xml
     <ProgressBar 
         android:id="@+id/loading_bar"
@@ -55,17 +53,17 @@ Tip: if you want to have a `ProgressBar`, then add a `ProgressBar` and name it `
         android:layout_height="wrap_content" />
 ```
 
-###Step2
+### Step 2
 
-Create a class which extends from `BaseSliderView`, and implement `getView()` method. In `getView()` method, inflate the layout file, and fill the arguments into it. 
+Create a class which extends from `BaseSliderView`, and implement the `getView()` method. In the `getView()` method, inflate the layout file, and pass the arguments into it.
 
-Tips: you can get arguments via `getTag()` or `getBundle()`.
+**Tip:** You can get arguments via `getTag()` or `getBundle()`.
 
 ![](http://www.easyicon.net/api/resize_png_new.php?id=1140722&size=32)  DO NOT forget to call `loadImage(ImageView target)` and `bindClickEvent(View target)` at last.
 
-if you don't call `loadImage(ImageView target)` then, the slider will not load the image into the target image view.
+If you don't call `loadImage(ImageView target)` then, the slider will not load the image into the target image view.
 
-if you don't call `bindClickEvent(View target)` then, the slider will not get click event when user click the view.
+If you don't call `bindClickEvent(View target)` then, the slider will not get the click event when user clicks the view.
 
 ```java
 public class TextSliderView extends BaseSliderView{
@@ -86,7 +84,7 @@ public class TextSliderView extends BaseSliderView{
 }
 ```
 
-###Step3
+### Step 3
 
 Start using your creative work.
 
@@ -98,4 +96,4 @@ demoSlider.description("Game of Thrones")
 slider.addSlider(demoSlider);
 ```
 
-Congratulations! You can custom your own slider view. Pretty easy right? :smiley: 
+Congratulations! You have created your own custom slider view. Pretty easy right? :smiley: 
