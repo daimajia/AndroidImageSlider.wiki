@@ -34,7 +34,7 @@ protected void onTransform(View view, float position) {
 }
 ```
 
-**NOTICE:** Please use `ViewHelp` (thanks to [NineOldDroid](https://github.com/JakeWharton/NineOldAndroids)) to make it compatible with Android 2.2+.
+**NOTICE:** Please use `ViewHelper` (thanks to [NineOldDroid](https://github.com/JakeWharton/NineOldAndroids)) to make it compatible with Android 2.2+.
 
 ### Step 3
 
