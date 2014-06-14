@@ -1,6 +1,6 @@
-###Step1
+### Basic Usage
 
-Add below xml to your layout.
+Add the following xml to your layout:
 
 ```java
 <com.daimajia.slider.library.Indicators.PagerIndicator
@@ -10,23 +10,19 @@ Add below xml to your layout.
         android:gravity="center"
 />
 ```
-###Step2
-
-Custom your own properties.
-
-####Properties Cheat Sheet
+### Customizable Properties
 
 |		Property		|		Description		|
-|----------------------|---------------------	|
-|		shape			|	oval | rect			|
-|		visibility		|	visible | invisible	|
-|	selected_drawable unselected_drawable	|You can use an image or custom drawable as indicator, if you decide to use your own drawable, then the build-in drawable and the properties associate with the build-in drawable will not work.
-|	selected_color unselected_color | the color of the indicator|
-|	selected_width	unselected_width | the width of the shape|
-|	selected_height	unselected_height| the height of the shape|
-|selected_padding_left unselecte_padding_left selected_padding_right unselected_padding_right selected_padding_top unselected_padding_top selected_padding_bottom unselected_padding_bottom | the padding of the inidicator|
+|:----------------------|:---------------------:|
+|		`shape`			|	`oval` &#124; `rect`			|
+|		`visibility`		|	`visible` &#124; `invisible`	|
+|	`selected_drawable unselected_drawable`	| You can use an image or custom drawable as the indicator. If you decide to use your own drawable, then the built-in drawable and the properties associated with the built-in drawable will not work. |
+|	`selected_color` `unselected_color`   | the color of the indicator |
+|	`selected_width` `unselected_width`   | the width of the shape     |
+|	`selected_height` `unselected_height` | the height of the shape    |
+|`selected_padding_left` `unselected_padding_left` `selected_padding_right` `unselected_padding_right` `selected_padding_top` `unselected_padding_top` `selected_padding_bottom` `unselected_padding_bottom` | the padding of the indicator |
 
-####Example
+#### Examples
 
 ![Demo-1](http://ww3.sinaimg.cn/mw690/610dc034jw1eh7metysj6j201y0150jn.jpg)
 ```xml
@@ -119,9 +115,20 @@ Custom your own properties.
         custom:unselected_height="6dp"
         />
 ```
-Please notice: `custom:selected_color`,`custom:selected_width`,`custom:selected_height` will not work, because you set an image as indicator. So, the build-in properties shape/color/width/height will not work.
 
-There are also some preset styles you can use. Source is [here](https://github.com/daimajia/AndroidImageSlider/blob/master/library%2Fsrc%2Fmain%2Fres%2Fvalues%2Fstyles.xml).
+**NOTE**: Because a custom image is used for the indicator, following properties will not work: 
+
+- `custom:selected_color`
+- `custom:selected_width`
+- `custom:selected_height`
+- `custom:shape`
+- `custom:color`
+- `custom:width`
+- `custom:height`
+
+### Preset Styles
+
+Source is [here](https://github.com/daimajia/AndroidImageSlider/blob/master/library%2Fsrc%2Fmain%2Fres%2Fvalues%2Fstyles.xml).
 
 Preset-1:
 
@@ -152,7 +159,8 @@ Preset-3:
         style="@style/AndroidImageSlider_Corner_Oval_Orange"
         />
 ```
-###Step3
+
+### Using the View
 
 Bind it with a `SliderLayout` instance.
 
@@ -160,4 +168,4 @@ Bind it with a `SliderLayout` instance.
 slider.setCustomIndicator((PagerIndicator) findViewById(R.id.custom_indicator));
 ```
 
-If you have a better indicator idea, please feel relax to [email me](mailto:daimajia@gmail.com), or submit a issue. :-D
+If you have a better indicator idea, please feel free to [email me](mailto:daimajia@gmail.com), or submit a issue. :-D
