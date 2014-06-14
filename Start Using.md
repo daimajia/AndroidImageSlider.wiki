@@ -1,8 +1,8 @@
-After your finished the configuration, you can start to using this.
+After you finished the configuration, you can start to using this.
 
-####Step1
+#### Step 1
 
-Add layout to your Layout.
+Add `SliderLayout` to your layout.
 
 ```java
 <com.daimajia.slider.library.SliderLayout
@@ -12,17 +12,17 @@ Add layout to your Layout.
 />
 ```
 
-####Step2
+#### Step 2
 
-Get the SliderLayout instance by involk `findViewById`. For example:
+Get the `SliderLayout` instance by invoking `findViewById`. For example:
 
 ```java
-SliderLayout sliderShow = (SliderLayout)findViewById(R.id.slider);
+SliderLayout sliderShow = (SliderLayout) findViewById(R.id.slider);
 ```
 
-####Step3
+#### Step3
 
-Let's make a slider, and add it into the sliderShow.
+Let's make a slider, and add it into the `sliderShow`.
 
 ```java
 TextSliderView textSliderView = new TextSliderView(this);
@@ -33,30 +33,28 @@ testSliderView
 sliderShow.addSlider(textSliderView);
 ```
 
-There are two preset slider show you can choose. 
+There are two preset slider shows you can choose. 
 
-| Show Type     		|  Descrition 		|
+| Show Type     		|  Description 		|
 |----------------------	|-----------------	|
-| DefaultSliderView 	| a default slider view, which only show an image. |
-| TextSliderView    	| a slider view which can not only show image but also have an ability to show some description text.|
+| DefaultSliderView 	| a default slider view, which can only show images. |
+| TextSliderView    	| a slider view which can show images with description text. |
 
 
-Of course, you can custom your own slider view, and welcome to contribute your amazing custom slider view.
+Of course, you can customize your own slider view, and are welcome to contribute your own amazing custom slider views.
 
 ------
 
-There also are some functions to change the properties of the SliderLayout.
+There also are some functions to change the properties of the `SliderLayout`.
 
-for example:
+For example:
 
-| Method				|	Description 	|
+| Method		|	Description 	|
 |----------------------	|------------------	|
-|setPresetTransformer	|There provided 15 types of view transiaction effect you can use|
-|setPresetIndicator		|There provided 6 types of indicators style|
-|setIndicatorVisibility	| Set the visibility of indicators.|
-|setSliderTransformDuration | Set the slider show duration|
-|startAutoCycle			|Start auto cycle	|
-|stopAutoCycle			|Stop auto cycle	|	
-|setDuration            | set the duration between two sliders change|
-
-
+|setPresetTransformer	| Choose from 15 provided view transition effects |
+|setPresetIndicator	| Choose from 6 provided indicator styles |
+|setIndicatorVisibility	| Set the visibility of indicators |
+|setSliderTransformDuration | Set the duration of slideshow transitions |
+|startAutoCycle		| Start auto cycle	|
+|stopAutoCycle		| Stop auto cycle	|	
+|setDuration            | Set the duration to display each slide |
