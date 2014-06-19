@@ -10,6 +10,9 @@ If you are using Android Studio, just add a one line code to your project root `
 
 ```groovy
 dependencies {
+    compile "com.android.support:support-v4:+"
+    compile 'com.squareup.picasso:picasso:2.3.2'
+    compile 'com.nineoldandroids:library:2.4.0'
     compile 'com.daimajia.slider:library:1.0.5@aar'
 }
 ```
@@ -19,6 +22,16 @@ Then click the `sync now` button in the Android Studio toolbar to make sure that
 If you are using maven to manage your project, add the following to your `pom.xml`:
 
 ```xml
+<dependency>
+    <groupId>com.squareup.picasso</groupId>
+    <artifactId>picasso</artifactId>
+    <version>2.3.2</version>
+</dependency>
+<dependency>
+    <groupId>com.nineoldandroids</groupId>
+    <artifactId>library</artifactId>
+    <version>2.4.0</version>
+</dependency>
 <dependency>
     <groupId>com.daimajia.slider</groupId>
     <artifactId>library</artifactId>
