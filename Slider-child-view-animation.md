@@ -94,7 +94,9 @@ public class DescriptionAnimation implements BaseAnimationInterface {
 }
 ```
 
-**NOTICE:** For compatibility back to Android 2.2, please use `ViewHelper` to get the properties of a view.
+**NOTICE:** For compatibility back to Android 2.2, please use `ViewHelper` to get the properties of a view. 
+
+You can also use my another library named [`AndroidViewAnimations`](https://github.com/daimajia/AndroidViewAnimations) to show amazing child view animation.
 
 ### Step 3
 
