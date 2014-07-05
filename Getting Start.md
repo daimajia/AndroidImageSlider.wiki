@@ -6,14 +6,14 @@ The first thing you have to do, is to load this library to your environment.
 
 #### Step 1
 
-If you are using Android Studio, just add a one line code to your project root `build.gralde`.
+If you are using Android Studio, just add the following code to your project root `build.gralde`.
 
 ```groovy
 dependencies {
     compile "com.android.support:support-v4:+"
     compile 'com.squareup.picasso:picasso:2.3.2'
     compile 'com.nineoldandroids:library:2.4.0'
-    compile 'com.daimajia.slider:library:1.0.7@aar'
+    compile 'com.daimajia.slider:library:1.0.8@aar'
 }
 ```
 
@@ -35,7 +35,7 @@ If you are using maven to manage your project, add the following to your `pom.xm
 <dependency>
     <groupId>com.daimajia.slider</groupId>
     <artifactId>library</artifactId>
-    <version>1.0.7</version>
+    <version>1.0.8</version>
     <type>apklib</type>
 </dependency>
 ```
