@@ -61,9 +61,11 @@ Create a class which extends from `BaseSliderView`, and implement the `getView()
 
 ![](http://www.easyicon.net/api/resize_png_new.php?id=1140722&size=32)  DO NOT forget to call `loadImage(ImageView target)` and `bindClickEvent(View target)` at last.
 
-If you don't call `loadImage(ImageView target)` then, the slider will not load the image into the target image view.
+@since 1.0.9
 
-If you don't call `bindClickEvent(View target)` then, the slider will not get the click event when user clicks the view.
+If you don't call `bindEventAndShow(View v,ImageView target);` then, the slider will not load the image into the target image view, and the event will not be bind.
+
+if you are still using v1.0.8 and before: please visit [here](https://github.com/daimajia/AndroidImageSlider/wiki/Slider-view/4dd75e28ea3181b4f816b103e30250a671014760)
 
 ```java
 public class TextSliderView extends BaseSliderView{
@@ -77,8 +79,7 @@ public class TextSliderView extends BaseSliderView{
         ImageView target = (ImageView)v.findViewById(R.id.daimajia_slider_image);
         TextView description = (TextView)v.findViewById(R.id.description);
         description.setText(getDescription());
-        loadImage(target);
-        bindClickEvent(v);
+        bindEventAndShow(v, target);
         return v;
     }
 }
