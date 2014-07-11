@@ -59,7 +59,7 @@ Create a class which extends from `BaseSliderView`, and implement the `getView()
 
 **Tip:** You can get arguments via `getTag()` or `getBundle()`.
 
-![](http://www.easyicon.net/api/resize_png_new.php?id=1140722&size=32)  DO NOT forget to call `loadImage(ImageView target)` and `bindClickEvent(View target)` at last.
+![](http://www.easyicon.net/api/resize_png_new.php?id=1140722&size=32)  DO NOT forget to call `bindEventAndShow(View v, ImageView target)` at last.
 
 @since 1.0.9
 
