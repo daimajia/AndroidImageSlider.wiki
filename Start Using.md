@@ -26,7 +26,7 @@ Let's make a slider, and add it into the `sliderShow`.
 
 ```java
 TextSliderView textSliderView = new TextSliderView(this);
-testSliderView
+textSliderView
 	.description("Game of Thrones")
 	.image("http://images.boomsbeat.com/data/images/full/19640/game-of-thrones-season-4-jpg.jpg");
 	
