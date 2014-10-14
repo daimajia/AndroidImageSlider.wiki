@@ -6,7 +6,7 @@ The first thing you have to do, is to load this library to your environment.
 
 #### Step 1
 
-If you are using Android Studio, just add the following code to your project root `build.gralde`.
+If you are using Android Studio, just add the following code to your project root `build.gradle`.
 
 ```groovy
 dependencies {
