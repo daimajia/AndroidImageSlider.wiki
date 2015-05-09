@@ -32,6 +32,14 @@ textSliderView
 	
 sliderShow.addSlider(textSliderView);
 ```
+Note! To prevent a memory leak on rotation, make sure to call stopAutoCycle() on the slider before activity or fragment is destroyed:
+```java
+@Override
+protected void onStop() {
+    sliderShow.stopAutoCycle();
+    super.onStop();
+}
+```
 
 There are two preset slider shows you can choose. 
 
